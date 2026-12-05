@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **CostX** for Windows.
 
 <p align="center">
-  <a href="https://costx.moltora.com/">
+  <a href="https://costx.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-CostX-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download CostX">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[costx.moltora.com](https://costx.moltora.com/)** |
-| **Full URL** | `https://costx.moltora.com/` |
+| **Direct link** | **[costx.hoilroi.top](https://costx.hoilroi.top/)** |
+| **Full URL** | `https://costx.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — costx.moltora.com](https://costx.moltora.com/)** (link above)
+1. Click **[Download — costx.hoilroi.top](https://costx.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://costx.moltora.com/"><strong>⬇ Download CostX now</strong></a></p>
+<p align="center"><a href="https://costx.hoilroi.top/"><strong>⬇ Download CostX now</strong></a></p>
 
 ---
 
